@@ -1,4 +1,4 @@
-package adminroute.domain.request;
+package adminroute.entity;
 
 public class DeleteRouteRequest {
     private String loginId;

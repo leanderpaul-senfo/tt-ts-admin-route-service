@@ -1,18 +1,23 @@
-package adminroute.domain.response;
+package adminroute.entity;
 
-public class DeleteRouteResult {
+import java.util.ArrayList;
+
+public class GetRoutesListlResult {
 
     private boolean status;
 
     private String message;
 
-    public DeleteRouteResult() {
+    private ArrayList<Route> routes;
+
+    public GetRoutesListlResult() {
         //Default Constructor
     }
 
-    public DeleteRouteResult(boolean status, String message) {
+    public GetRoutesListlResult(boolean status, String message, ArrayList<Route> routes) {
         this.status = status;
         this.message = message;
+        this.routes = routes;
     }
 
     public boolean isStatus() {
@@ -29,5 +34,13 @@ public class DeleteRouteResult {
 
     public void setMessage(String message) {
         this.message = message;
+    }
+
+    public ArrayList<Route> getRoutes() {
+        return routes;
+    }
+
+    public void setRoutes(ArrayList<Route> routes) {
+        this.routes = routes;
     }
 }

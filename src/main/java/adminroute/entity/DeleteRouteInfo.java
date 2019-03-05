@@ -1,4 +1,4 @@
-package adminroute.domain.bean;
+package adminroute.entity;
 
 public class DeleteRouteInfo {
 

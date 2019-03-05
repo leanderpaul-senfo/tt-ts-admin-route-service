@@ -1,4 +1,4 @@
-package adminroute.domain.request;
+package adminroute.entity;
 
 public class CreateAndModifyRouteRequest {
     private String loginId;

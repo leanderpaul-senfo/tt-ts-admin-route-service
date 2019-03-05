@@ -1,23 +1,18 @@
-package adminroute.domain.response;
+package adminroute.entity;
 
-import adminroute.domain.bean.Route;
-
-public class CreateAndModifyRouteResult {
+public class DeleteRouteResult {
 
     private boolean status;
 
     private String message;
 
-    private Route route;
-
-    public CreateAndModifyRouteResult() {
+    public DeleteRouteResult() {
         //Default Constructor
     }
 
-    public CreateAndModifyRouteResult(boolean status, String message, Route route) {
+    public DeleteRouteResult(boolean status, String message) {
         this.status = status;
         this.message = message;
-        this.route = route;
     }
 
     public boolean isStatus() {
@@ -34,13 +29,5 @@ public class CreateAndModifyRouteResult {
 
     public void setMessage(String message) {
         this.message = message;
-    }
-
-    public Route getRoute() {
-        return route;
-    }
-
-    public void setRoute(Route route) {
-        this.route = route;
     }
 }
