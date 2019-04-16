@@ -1,6 +1,6 @@
 package adminroute.entity;
 
-public class CreateAndModifyRouteRequest {
+public class RouteInfo {
     private String loginId;
 
     private String startStation;
@@ -13,7 +13,7 @@ public class CreateAndModifyRouteRequest {
 
     private String id;
 
-    public CreateAndModifyRouteRequest() {
+    public RouteInfo() {
         //Default Constructor
     }
 
